@@ -68,6 +68,28 @@
                 "type": "game"
             },
             {
+                "id": "bobpicles",
+                "name": "Bob & Picles",
+                "description": "A top-down cooperative multiplayer game developed in Unity, where two players must work together to progress through levels, collect items, and fight enemies. The game features two playable characters: Bob, who specializes in melee attacks, and Picles, who has a long-range attack.",
+                "text": [
+                    "The game was entirely developed in Unity using C#. It features animation systems, 2D physics, the Input System with Player Input for local co-op, tilemaps, responsive UI systems, 2D navigation AI, and ScriptableObjects for scene and audio management.",
+                    "For online multiplayer functionality, the project uses the Netcode for GameObjects, Authentication, and Multiplayer Services packages."
+                ],
+                "tools": ["Unity", "C#", "Multiplayer", "Netcode for GameObjects"],
+                "links": [
+                    {
+                        "href": "https://github.com/bruno08nunes/Bob-e-Picles",
+                        "title": "View Source Code"
+                    },
+                    {
+                        "href": "https://bruno08nunes.itch.io/bob-picles",
+                        "title": "View Project"
+                    }
+                ],
+                "isMain": true,
+                "type": "game"
+            },
+            {
                 "id": "generoll",
                 "name": "Generoll",
                 "description": "A dice game inspired by Yahtzee, developed in Unity with C#. It includes collectible items that grant bonuses to the player.",
@@ -137,7 +159,6 @@
                         "title": "Code"
                     }
                 ],
-                "isMain": true,
                 "type": "web"
             },
             {

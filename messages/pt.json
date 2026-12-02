@@ -68,6 +68,28 @@
                 "type": "game"
             },
             {
+                "id": "bobpicles",
+                "name": "Bob & Picles",
+                "description": "Jogo multiplayer cooperativo top-down, desenvolvido na Unity, no qual dois jogadores devem trabalhar juntos para avançar pelas fases, resgatar coletáveis e enfrentar inimigos. Os dois personagens disponíveis são Bob, que ataca a curta distância, e Picles, que possui um ataque de longa distância.",
+                "text": [
+                    "O jogo foi desenvolvido inteiramente na Unity utilizando a linguagem C#. Ele utiliza sistemas de animações, física 2D, Input System com Player Input para o co-op local, tilemaps, sistemas de UI responsivos, IA de navegação 2D, ScriptableObjects para cenas e sons.",
+                    "Para o multiplayer online, foram utilizados os pacotes Netcode for GameObjects, Authentication e Multiplayer Services."
+                ],
+                "tools": ["Unity", "C#", "Multiplayer", "Netcode for GameObjects"],
+                "links": [
+                    {
+                        "href": "https://github.com/bruno08nunes/Bob-e-Picles",
+                        "title": "Ver Código"
+                    },
+                    {
+                        "href": "https://bruno08nunes.itch.io/bob-picles",
+                        "title": "Ver Projeto"
+                    }
+                ],
+                "isMain": true,
+                "type": "game"
+            },
+            {
                 "id": "generoll",
                 "name": "Generoll",
                 "description": "Jogo de dados inspirado em General desenvolvido na Unity com C#. Ele possui itens que dão bônus ao jogador.",
@@ -137,7 +159,6 @@
                         "title": "Ver Código"
                     }
                 ],
-                "isMain": true,
                 "type": "web"
             },
             {
